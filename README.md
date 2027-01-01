@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Sajin
 
-<!--
-**quantivarius/quantivarius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+High school student working where math, markets, and molecules meet.
 
-Here are some ideas to get you started:
+### Working on
+- **The Price of Re-estimation:** how much portfolio turnover comes from estimation noise instead of real market changes
+- **Computational chemistry:** using calculations to check whether a molecule's reported structure is right
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interested in
+Quantitative finance · statistics · computational chemistry · machine learning
+
+### Status
+Code is coming as projects are finished and ready to share.
